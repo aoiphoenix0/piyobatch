@@ -1,0 +1,13 @@
+name: calm_culture
+description: Calm indigo for Japan culture / news (YAML example)
+bg_top: "#312e81"
+bg_bottom: "#0f766e"
+accent: "#a7f3d0"
+text_color: "#ffffff"
+motion: pan_right
+transition: fade
+transition_duration: 0.5
+subtitle_font: Noto Sans CJK JP
+subtitle_max_chars: 14
+bgm_volume: 0.08
+shapes: circles

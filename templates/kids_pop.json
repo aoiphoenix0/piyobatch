@@ -1,0 +1,15 @@
+{
+  "name": "kids_pop",
+  "description": "Bright pop colors for kids education",
+  "bg_top": "#f59e0b",
+  "bg_bottom": "#ec4899",
+  "accent": "#fef08a",
+  "text_color": "#ffffff",
+  "motion": "zoom_in",
+  "transition": "slideleft",
+  "transition_duration": 0.4,
+  "subtitle_font": "Noto Sans CJK JP",
+  "subtitle_max_chars": 12,
+  "bgm_volume": 0.10,
+  "shapes": "circles"
+}

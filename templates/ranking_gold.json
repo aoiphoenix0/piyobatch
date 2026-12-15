@@ -1,0 +1,15 @@
+{
+  "name": "ranking_gold",
+  "description": "Dark + gold for ranking videos",
+  "bg_top": "#111827",
+  "bg_bottom": "#374151",
+  "accent": "#f59e0b",
+  "text_color": "#ffffff",
+  "motion": "zoom_out",
+  "transition": "wipeleft",
+  "transition_duration": 0.35,
+  "subtitle_font": "Noto Sans CJK JP",
+  "subtitle_max_chars": 14,
+  "bgm_volume": 0.12,
+  "shapes": "triangles"
+}
