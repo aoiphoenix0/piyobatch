@@ -1,0 +1,11 @@
+# PiyoBatch core dependencies (everything else is optional / local services)
+Pillow>=10.0
+
+# Optional:
+# PyYAML>=6.0      # YAML config / templates
+# edge-tts>=6.1    # free English neural TTS
+#
+# External tools (not pip packages):
+# - FFmpeg   https://ffmpeg.org/download.html   (required for rendering)
+# - Ollama   https://ollama.com                 (optional, local LLM scripts)
+# - VOICEVOX https://voicevox.hiroshiba.jp      (optional, Japanese TTS)

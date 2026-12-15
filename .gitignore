@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# PiyoBatch runtime
+output/
+.piyobatch-cache/
+config.json
+*.local.json
+
+# Media / user assets (rights vary - never commit by default)
+assets/*
+!assets/README.md
+*.mp4
+!samples/*.mp4
+*.wav
+*.mp3
+
+# Secrets / personal data
+.env
+*.key
+credentials*.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,14 @@
+{
+  "ollama_url": "http://127.0.0.1:11434",
+  "ollama_model": "llama3.1",
+  "voicevox_url": "http://127.0.0.1:50021",
+  "voicevox_speaker": 3,
+  "sfx_enabled": true,
+  "sfx_volume": 0.5,
+  "sfx_dir": "assets/se",
+  "bgm_ducking": true,
+  "loudnorm": true,
+  "karaoke_subtitles": true,
+  "output_dir": "output",
+  "cache_dir": ".piyobatch-cache"
+}
