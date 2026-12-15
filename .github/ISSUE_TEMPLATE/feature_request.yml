@@ -1,0 +1,15 @@
+name: Feature request
+description: Suggest an idea (new genre, template, TTS engine, ...)
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: Remember core features must stay free and local-first.

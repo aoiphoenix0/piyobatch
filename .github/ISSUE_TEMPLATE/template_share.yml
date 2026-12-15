@@ -1,0 +1,16 @@
+name: Share a template
+description: Propose a community template for templates/
+labels: [template]
+body:
+  - type: textarea
+    id: template
+    attributes:
+      label: Template JSON/YAML
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: preview
+    attributes:
+      label: Preview
+      description: Attach a thumbnail or short clip made with it, if you can.
